@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Wars Universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pathway+Gothic+One&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Star_Wars_Logo.svg/694px-Star_Wars_Logo.svg.png" alt="Star Wars Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#personagens">Personagens</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#jogo">Jogo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>O Universo de Star Wars</h1>
+                <p>Uma galáxia cheia de aventuras, heróis lendários e vilões inesquecíveis</p>
+                <button id="explore-btn">Explore Agora</button>
+            </div>
+        </section>
+
+        <section id="historia" class="historia">
+            <div class="container">
+                <h2>A História de Star Wars</h2>
+                <div class="text-crawl-container">
+                    <div class="text-crawl">
+                        <h3>Episódio IV: Uma Nova Esperança</h3>
+                        <p>Há muito tempo, em uma galáxia muito, muito distante... George Lucas criou um universo cinematográfico que revolucionaria para sempre a cultura pop. Lançado em 1977, o primeiro filme "Star Wars" (posteriormente renomeado como "Episódio IV: Uma Nova Esperança") foi um fenômeno imediato que cativou audiências ao redor do mundo.</p>
+                        <p>A história épica de uma guerra entre o Império Galáctico e a Aliança Rebelde, com personagens icônicos como Luke Skywalker, Princesa Leia, Han Solo e o temível Darth Vader, conquistou gerações de fãs, definindo o padrão para filmes de ficção científica e fantasia, além de revolucionar a indústria de efeitos especiais.</p>
+                    </div>
+                </div>
+                
+                <div class="trilogias">
+                    <div class="trilogia">
+                        <h3>Trilogia Original</h3>
+                        <p>Os Episódios IV, V e VI (1977-1983) apresentaram a jornada do herói Luke Skywalker, que descobre sua herança Jedi e enfrenta o temível Império Galáctico. Com a ajuda da Princesa Leia, Han Solo e outros aliados, Luke luta contra o Imperador Palpatine e tenta redimir seu pai, Darth Vader.</p>
+                        <div class="trilogia-info">
+                            <p>1977-1983 | Direção: George Lucas, Irvin Kershner, Richard Marquand</p>
+                        </div>
+                        <div class="trilogia-personagens">
+                            <span class="personagem-tag">Luke Skywalker</span>
+                            <span class="personagem-tag">Princesa Leia</span>
+                            <span class="personagem-tag">Han Solo</span>
+                            <span class="personagem-tag">Darth Vader</span>
+                        </div>
+                    </div>
+                    <div class="trilogia">
+                        <h3>Trilogia Prequel</h3>
+                        <p>Os Episódios I, II e III (1999-2005) revelaram a trágica origem de Darth Vader, contando a história de Anakin Skywalker, um jovem escravo com grande potencial na Força que é descoberto pelo Mestre Jedi Qui-Gon Jinn. Acompanhamos sua ascensão como Jedi e sua eventual queda para o lado sombrio da Força.</p>
+                        <div class="trilogia-info">
+                            <p>1999-2005 | Direção: George Lucas</p>
+                        </div>
+                        <div class="trilogia-personagens">
+                            <span class="personagem-tag">Anakin Skywalker</span>
+                            <span class="personagem-tag">Padmé Amidala</span>
+                            <span class="personagem-tag">Obi-Wan Kenobi</span>
+                            <span class="personagem-tag">Palpatine</span>
+                        </div>
+                    </div>
+                    <div class="trilogia">
+                        <h3>Trilogia Sequência</h3>
+                        <p>Os Episódios VII, VIII e IX (2015-2019) trouxeram novos heróis como Rey, Finn e Poe, que se juntam à resistência liderada pela General Leia Organa contra a Primeira Ordem. Esta trilogia explora o legado dos Skywalker e conclui a saga de nove filmes, fechando arcos de história que começaram décadas antes.</p>
+                        <div class="trilogia-info">
+                            <p>2015-2019 | Direção: J.J. Abrams, Rian Johnson</p>
+                        </div>
+                        <div class="trilogia-personagens">
+                            <span class="personagem-tag">Rey</span>
+                            <span class="personagem-tag">Finn</span>
+                            <span class="personagem-tag">Poe Dameron</span>
+                            <span class="personagem-tag">Kylo Ren</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="personagens" class="personagens">
+            <div class="container">
+                <h2>Personagens Icônicos</h2>
+                <p>Descubra os personagens que fizeram de Star Wars uma das maiores sagas de todos os tempos. De heróis valentes a vilões memoráveis, cada personagem tem uma história fascinante para contar nesta galáxia muito, muito distante.</p>
+                
+                <div class="personagem-acoes">
+                    <button id="personagem-btn">Descobrir Personagem</button>
+                    <button id="personagem-img-btn">Ver Imagem</button>
+                </div>
+                
+                <div id="card-container" class="card-container">
+                    <div id="card" class="card">
+                        <div class="card-front">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Star_Wars_Logo.svg/694px-Star_Wars_Logo.svg.png" alt="Star Wars Logo">
+                            <h3>Clique nos botões acima para descobrir um personagem</h3>
+                            <p>A Força está esperando por você!</p>
+                        </div>
+                        <div class="card-back">
+                            <div id="personagem-info">
+                            </div>
+                            <button id="voltar-btn">Voltar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="galeria">
+            <div class="container">
+                <h2>A Galáxia de Star Wars</h2>
+                <div class="carrossel">
+                    <div class="carrossel-container">
+                        <div id="slides" class="slides">
+                            <div class="slide">
+                                <img src="https://images.unsplash.com/photo-1547700055-b61cacebece9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Millennium Falcon">
+                                <div class="caption">
+                                    <h3>Stormtroopers</h3>
+                                    <p>Os soldados do Império conhecidos por sua imprecisão</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./millenium falcom.jpg" alt="Droides">
+                                <div class="caption">
+                                    <h3>Millennium Falcon</h3>
+                                    <p>A icônica nave de Han Solo e Chewbacca</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./sabres.jpg" alt="Sabres de Luz">
+                                <div class="caption">
+                                    <h3>Sabres de Luz</h3>
+                                    <p>A arma elegante de uma era mais civilizada</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="https://images.unsplash.com/photo-1546561892-65bf811416b9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Darth Vader">
+                                <div class="caption">
+                                    <h3>Darth Vader</h3>
+                                    <p>O mais icônico vilão da saga Star Wars</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./tatooine.jpg" alt="Mestre Yoda">
+                                <div class="caption">
+                                    <h3>Tatooine</h3>
+                                    <p>O planeta dos dois sóis onde a aventura começou</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="https://images.unsplash.com/photo-1608346128025-1896b97a6fa7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Tatooine">
+                                <div class="caption">
+                                    <h3>Boba Fett</h3>
+                                    <p>Um Mandalorian, o maior caçador de recompensças de sua geração, um verdadeiro anti-herói</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Stormtroopers">
+                                <div class="caption">
+                                    <h3>Baby Yoda</h3>
+                                    <p>Provavelmente um dos últimos de sua espécie, extremamente velho, e forte, e talvez o mais fofo de todos.</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./endor.jpeg" alt="Endor">
+                                <div class="caption">
+                                    <h3>Endor</h3>
+                                    <p>O planeta florestal lar dos adoráveis Ewoks</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./X-wing.jpg" alt="X-Wing">
+                                <div class="caption">
+                                    <h3>X-Wing</h3>
+                                    <p>A icônica nave de combate da Aliança Rebelde</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./capacete.jpeg" alt="Capacete Imperial">
+                                <div class="caption">
+                                    <h3>Capacete Imperial</h3>
+                                    <p>Símbolos do poder e opressão do Império Galáctico</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./r2d2.jpg" alt="Droides">
+                                <div class="caption">
+                                    <h3>Droides</h3>
+                                    <p>Robôs inteligentes, ou nem tanto, que são essenciais em batalha ou em missões na galáxia.</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./jakku.jpeg" alt="Jakku">
+                                <div class="caption">
+                                    <h3>Jakku</h3>
+                                    <p>O planeta deserto onde Rey foi encontrada</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./estrela da morte.jpg" alt="Estrela da Morte">
+                                <div class="caption">
+                                    <h3>Estrela da Morte</h3>
+                                    <p>A estação de batalha do Império capaz de destruir planetas</p>
+                                </div>
+                            </div>
+                            <div class="slide">
+                                <img src="./at-at.jpg" alt="AT-AT">
+                                <div class="caption">
+                                    <h3>AT-AT</h3>
+                                    <p>Os imponentes transportes blindados do Império</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="prev" class="carrossel-btn prev">&lt;</button>
+                    <button id="next" class="carrossel-btn next">&gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="jogo" class="jogo">
+            <div class="container">
+                <h2>Desafio Jedi</h2>
+                <div class="jogo-container">
+                    <div id="jogo-area" class="jogo-area">
+                        <div id="score-display" class="score-display">
+                            Pontuação: <span id="score-counter">0</span>
+                        </div>
+                        <img id="player" class="player" src="./luke.jpg" alt="Luke Skywalker">
+                        <img id="obstacle" class="obstacle" src="./estrela da morte.jpg" alt="Estrela da Morte">
+                        <div class="stars"></div>
+                        <button id="start-btn" class="start-btn">Iniciar</button>
+                    </div>
+                    <div id="game-over" class="game-over">
+                        <div class="game-over-content">
+                            <h2>Game Over</h2>
+                            <p>A Força não estava com você!</p>
+                            <div class="final-score">
+                                <p>Sua pontuação:</p>
+                                <p id="final-score">0</p>
+                            </div>
+                            <button id="restart-btn">Tentar Novamente</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="instrucoes">
+                    <p>Pressione a barra de espaço ou toque na tela para fazer Luke pular sobre a Estrela da Morte. A cada 5 pontos, a Estrela da Morte ficará mais rápida!</p>
+                    <p class="force">Que a Força esteja com você!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Star_Wars_Logo.svg/694px-Star_Wars_Logo.svg.png" alt="Star Wars Logo">
+            <p><copy>© Matheus Rodrigues Quaresma</copy> - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

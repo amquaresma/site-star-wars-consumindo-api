@@ -1,0 +1,727 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #fff;
+    background-color: #000;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+h1, h2, h3 {
+    font-family: 'Pathway Gothic One', sans-serif;
+    color: #FFE81F;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 10px rgba(255, 232, 31, 0.6);
+}
+
+section {
+    padding: 100px 0 60px;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.9), rgba(0,0,0,0.7));
+    z-index: 1;
+}
+
+button {
+    background-color: #FFE81F;
+    color: #000;
+    font-family: 'Pathway Gothic One', sans-serif;
+    text-transform: uppercase;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 0 15px rgba(255, 232, 31, 0.5);
+}
+
+button:hover {
+    background-color: rgba(255, 232, 31, 0.8);
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(255, 232, 31, 0.7);
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-bottom: 1px solid #333;
+    z-index: 1000;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img {
+    height: 40px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+header nav li {
+    margin: 0 8px;
+}
+
+header nav a {
+    font-family: 'Pathway Gothic One', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #FFE81F;
+    text-decoration: none;
+    transition: color 0.3s;
+    position: relative;
+}
+
+header nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #FFE81F;
+    transition: width 0.3s;
+}
+
+header nav a:hover::after, 
+header nav a.active::after {
+    width: 100%;
+}
+
+header nav a:hover, 
+header nav a.active {
+    color: #fff;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url('https://images.unsplash.com/photo-1546561892-65bf811416b9?auto=format&fit=crop&w=1470&q=80');
+}
+
+.hero-content {
+    max-width: 700px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 15px rgba(255, 232, 31, 0.7);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* História Section */
+.historia {
+    background-image: url('https://images.unsplash.com/photo-1506703719100-a0b3a494befc?auto=format&fit=crop&w=1470&q=80');
+    position: relative;
+}
+
+.historia::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/star-field.png');
+    z-index: 2;
+    opacity: 0.3;
+    pointer-events: none;
+}
+
+.text-crawl-container {
+    perspective: 400px;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    overflow: hidden;
+    position: relative;
+    height: 300px;
+}
+
+.text-crawl {
+    position: relative;
+    top: 0;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    color: #FFE81F;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background-color: rgba(30, 30, 30, 0.7);
+    /* Efeito de texto inclinado estilo Star Wars */
+    transform: perspective(400px) rotateX(25deg);
+    transform-origin: 50% 100%;
+    font-family: 'Pathway Gothic One', sans-serif;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    box-shadow: 0 0 25px rgba(255, 232, 31, 0.2);
+    z-index: 5;
+}
+
+.text-crawl h3 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.text-crawl p {
+    margin-bottom: 15px;
+    font-size: larger;
+}
+
+.trilogias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    position: relative;
+    z-index: 5;
+}
+
+.trilogia {
+    flex: 1;
+    padding: 25px;
+    border: 1px solid #444;
+    border-radius: 12px;
+    background-color: rgba(30, 30, 30, 0.7);
+    transition: all 0.3s;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.trilogia::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(to right, #FFE81F, transparent);
+}
+
+.trilogia:hover {
+    border-color: #FFE81F;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7), 0 0 20px rgba(255, 232, 31, 0.3);
+}
+
+.trilogia h3 {
+    margin-bottom: 16px;
+    font-size: 1.5rem;
+    position: relative;
+    display: inline-block;
+}
+
+.trilogia h3::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background-color: #FFE81F;
+}
+
+.trilogia p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.trilogia-info {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.trilogia-personagens {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.personagem-tag {
+    background: rgba(255, 232, 31, 0.2);
+    color: #FFE81F;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    display: inline-block;
+}
+
+/* Personagens Section */
+.personagens {
+    background-image: url('https://images.unsplash.com/photo-1579935110464-fcd041be62d0?auto=format&fit=crop&w=1470&q=80');
+    text-align: center;
+}
+
+.personagens > .container > p {
+    max-width: 800px;
+    margin: 0 auto 2rem;
+}
+
+.personagem-acoes {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 2.5rem;
+}
+
+.card-container {
+    perspective: 1000px;
+    width: 288px;
+    height: 420px;
+    margin: 0 auto;
+}
+
+.card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+
+.card.flipped {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 12px;
+    background: linear-gradient(to bottom, #1E1E1E, #000);
+    border: 2px solid #FFE81F;
+    box-shadow: 0 0 30px rgba(255, 232, 31, 0.3);
+}
+
+.card-front {
+    z-index: 2;
+}
+
+.card-back {
+    transform: rotateY(180deg);
+    justify-content: space-between;
+}
+
+.card-front img {
+    width: 144px;
+    margin-bottom: 20px;
+}
+
+.card-front h3 {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+#personagem-info {
+    flex: 1;
+    width: 100%;
+}
+
+#personagem-info h3 {
+    margin-bottom: 16px;
+    text-shadow: 0 0 10px rgba(255, 232, 31, 0.5);
+}
+
+.personagem-propriedade {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.personagem-propriedade span:first-child {
+    color: #ccc;
+}
+
+.personagem-img {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 16px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.error-message {
+    color: #E74C3C;
+}
+
+/* Galeria Section */
+.galeria {
+    background-image: url('https://images.unsplash.com/photo-1579566473293-a0215f2a7946?auto=format&fit=crop&w=1470&q=80');
+}
+
+.carrossel {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+}
+
+.carrossel-container {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease;
+    height: 100%;
+}
+
+.slide {
+    min-width: 100%;
+    height: 350px;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+}
+
+.caption h3 {
+    margin-bottom: 5px;
+    text-shadow: 0 0 10px rgba(255, 232, 31, 0.5);
+}
+
+.carrossel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: #FFE81F;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.carrossel-btn:hover {
+    background-color: rgba(0,0,0,0.7);
+    box-shadow: 0 0 15px rgba(255, 232, 31, 0.5);
+}
+
+.prev {
+    left: 8px;
+}
+
+.next {
+    right: 8px;
+}
+
+/* Jogo Section */
+.jogo {
+    background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1470&q=80');
+}
+
+.jogo-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.jogo-area {
+    position: relative;
+    width: 100%;
+    height: 384px;
+    border-bottom: 8px solid #FFE81F;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #000;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.7), 0 0 20px rgba(255, 232, 31, 0.3);
+}
+
+.score-display {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background-color: rgba(0,0,0,0.7);
+    color: #FFE81F;
+    padding: 8px 12px;
+    border-radius: 4px;
+    z-index: 30;
+    font-family: 'Pathway Gothic One', sans-serif;
+    border: 1px solid rgba(255, 232, 31, 0.3);
+    box-shadow: 0 0 10px rgba(255, 232, 31, 0.2);
+}
+
+.player {
+    position: absolute;
+    bottom: 0;
+    left: 48px;
+    width: 80px;
+    height: 96px;
+    z-index: 20;
+}
+
+.obstacle {
+    position: absolute;
+    bottom: 0;
+    right: -80px;
+    width: 80px;
+    height: 80px;
+    z-index: 10;
+}
+
+.stars {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=1470&q=80');
+    background-size: cover;
+}
+
+.start-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.25rem;
+    padding: 16px 32px;
+    z-index: 30;
+}
+
+.instrucoes {
+    text-align: center;
+    margin-top: 32px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 232, 31, 0.2);
+}
+
+.force {
+    color: #FFE81F;
+    font-family: 'Pathway Gothic One', sans-serif;
+    font-size: 1.25rem;
+    margin-top: 10px;
+}
+
+/* Game Over */
+.game-over {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    display: none;
+}
+
+.game-over-content {
+    text-align: center;
+    background-color: rgba(20, 20, 20, 0.9);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(255, 232, 31, 0.3);
+    border: 2px solid rgba(255, 232, 31, 0.3);
+    max-width: 400px;
+}
+
+.game-over h2 {
+    color: #E74C3C;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(231, 76, 60, 0.5);
+}
+
+.final-score {
+    margin: 32px 0;
+}
+
+.final-score p:last-child {
+    font-size: 3rem;
+    font-family: 'Pathway Gothic One', sans-serif;
+    color: #FFE81F;
+    text-shadow: 0 0 15px rgba(255, 232, 31, 0.7);
+}
+
+/* Footer */
+footer {
+    padding: 40px 0;
+    background-color: rgba(0,0,0,0.8);
+    border-top: 1px solid #333;
+    text-align: center;
+}
+
+footer img {
+    height: 32px;
+    margin-bottom: 20px;
+}
+
+/* Animações */
+@keyframes jump {
+    0% { transform: translateY(0); }
+    40% { transform: translateY(-150px); }
+    60% { transform: translateY(-150px); }
+    100% { transform: translateY(0); }
+}
+
+.jump {
+    animation: jump 1s ease-in-out; 
+}
+
+@keyframes obstacle-move {
+    0% { right: -80px; }
+    100% { right: 100%; }
+}
+
+.obstacle-animation {
+    animation: obstacle-move 2s infinite linear;
+}
+
+.obstacle-faster {
+    animation-duration: 1.5s;
+}
+
+.obstacle-even-faster {
+    animation-duration: 1.2s;
+}
+
+.obstacle-fastest {
+    animation-duration: 0.9s;
+}
+
+/* responsividade */
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    .trilogias {
+        grid-template-columns: 1fr;
+    }
+    
+    header nav li {
+        margin: 0 4px;
+    }
+    
+    .personagem-acoes {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .text-crawl-container {
+        height: 400px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.75rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    header {
+        flex-direction: column;
+        padding: 12px;
+    }
+    
+    header .logo {
+        margin-bottom: 12px;
+    }
+    
+    .text-crawl-container {
+        height: 450px;
+    }
+}      
